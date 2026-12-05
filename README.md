@@ -1,37 +1,31 @@
 # Flutter Lab Experiments 🚀
 
-A collection of Flutter and Dart lab experiments developed using **Android Studio**. This repository contains practical examples to learn Flutter application development, UI design, and essential Flutter concepts.
+A collection of Flutter practical lab experiments developed using **Flutter and Dart**. This repository contains source code and output screenshots for learning and practicing Flutter application development.
 
-## 📌 About This Project
+## 📌 About the Project
 
-This project includes 16 practical Flutter experiments (Exp 1A to Exp 8B). Each experiment is maintained as a separate Dart file inside the `lib` folder.
+This project demonstrates fundamental Flutter concepts through practical experiments, including UI development, widgets, layouts, and styling.
 
 ## 🧪 Experiments
 
-| Experiment | Dart File |
+| Experiment | Description |
 |---|---|
-| Experiment 1A | `exp1a.dart` |
-| Experiment 1B | `exp1b.dart` |
-| Experiment 2A | `exp2a.dart` |
-| Experiment 2B | `exp2b.dart` |
-| Experiment 3A | `exp3a.dart` |
-| Experiment 3B | `exp3b.dart` |
-| Experiment 4A | `exp4a.dart` |
-| Experiment 4B | `exp4b.dart` |
-| Experiment 5A | `exp5a.dart` |
-| Experiment 5B | `exp5b.dart` |
-| Experiment 6A | `exp6a.dart` |
-| Experiment 6B | `exp6b.dart` |
-| Experiment 7A | `exp7a.dart` |
-| Experiment 7B | `exp7b.dart` |
-| Experiment 8A | `exp8a.dart` |
-| Experiment 8B | `exp8b.dart` |
+| Experiment 1A & 1B | Flutter practical programs |
+| Experiment 2A & 2B | Flutter practical programs |
+| Experiment 3A & 3B | Flutter practical programs |
+| Experiment 4A & 4B | Flutter practical programs |
+| Experiment 5A & 5B | Flutter practical programs |
+| Experiment 6A & 6B | Flutter practical programs |
+| Experiment 7A & 7B | Flutter practical programs |
+| Experiment 8A & 8B | Flutter practical programs |
 
 ## 🛠️ Technologies Used
 
 - Flutter
 - Dart
 - Android Studio
+- Visual Studio Code
+- Git and GitHub
 
 ## 📂 Project Structure
 
@@ -43,58 +37,71 @@ Flutter-Lab-Experiments/
 │   ├── exp1b.dart
 │   ├── exp2a.dart
 │   ├── exp2b.dart
-│   ├── ...
+│   ├── exp3a.dart
+│   ├── exp3b.dart
+│   ├── exp4a.dart
+│   ├── exp4b.dart
+│   ├── exp5a.dart
+│   ├── exp5b.dart
+│   ├── exp6a.dart
+│   ├── exp6b.dart
+│   ├── exp7a.dart
+│   ├── exp7b.dart
 │   ├── exp8a.dart
 │   ├── exp8b.dart
 │   └── main.dart
 │
+├── screenshots/
 ├── android/
 ├── ios/
 ├── web/
 ├── windows/
-├── linux/
-├── macos/
-│
 ├── pubspec.yaml
 └── README.md
 ```
 
-## ⚙️ How to Run
+## 📸 Output Screenshots
+
+All experiment output screenshots are available in the [`screenshots`](screenshots/) folder.
+
+The screenshots demonstrate the outputs of the Flutter practical programs.
+
+## ▶️ How to Run
 
 1. Clone this repository:
 
-   ```bash
-   git clone https://github.com/rakshithayalla10/Flutter-Lab-Experiments.git
-   ```
+```bash
+git clone https://github.com/rakshithayalla10/Flutter-Lab-Experiments.git
+```
 
-2. Open the project in Android Studio.
+2. Open the project in Android Studio or VS Code.
 
-3. Get the required dependencies:
+3. Get the dependencies:
 
-   ```bash
-   flutter pub get
-   ```
+```bash
+flutter pub get
+```
 
 4. Run the application:
 
-   ```bash
-   flutter run
-   ```
+```bash
+flutter run
+```
 
 ## 🎯 Learning Objectives
 
-- Understand Flutter application structure.
+- Understand Flutter application development.
 - Practice Dart programming.
-- Develop Flutter user interfaces.
-- Learn practical mobile application development.
-- Gain hands-on experience with Android Studio.
+- Learn to create user interfaces using Flutter widgets.
+- Understand widget styling and layouts.
+- Gain practical experience in building Flutter applications.
 
 ## 👩‍💻 Author
 
 **Rakshitha Yalla**
 
-GitHub: [@rakshithayalla10](https://github.com/rakshithayalla10)
+- GitHub: [@rakshithayalla10](https://github.com/rakshithayalla10)
 
 ---
 
-⭐ If you find this repository useful, feel free to star it!
+⭐ If you find this repository useful, feel free to explore and star it!
